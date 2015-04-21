@@ -1,0 +1,1 @@
+- [ ] Rethink signatures. Parameters should be IEnumerable<Signature> not IEnumerable<IParameter>.
